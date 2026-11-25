@@ -1,0 +1,9 @@
+#cab {
+    border: 10px 
+}
+#cabeçalho{
+    border: 10px solid #000000;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    
+}
