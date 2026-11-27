@@ -1,9 +1,29 @@
+:root{
+    --cor-fundo :#f6dccf;
+}
+
+body{
+    background-color: var(--cor-fundo);
+}
+
 #cab {
     border: 10px 
 }
 #cabeçalho{
     border: 10px solid #000000;
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns:repeat(3, 1fr);
+    grid-template-rows: 1;
+    padding: 30px;
+    justify-items: center;
+    place-items: center;
+}
+
+#titulo{
+    margin: auto;
+    font-size: 50px;
+}
+#busca{
+    justify-self: end;
     
 }
