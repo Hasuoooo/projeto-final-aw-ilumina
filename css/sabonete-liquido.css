@@ -13,10 +13,12 @@ body {
     font-family: 'Poppins', sans-serif;
     background-color: var(--cor-fundo);
 }
-nav{
+
+nav {
     justify-self: start;
     margin-left: -10px;
 }
+
 #cabeçalho {
     width: 1300px;
     margin: 0px auto;
@@ -93,10 +95,24 @@ nav {
 a {
     color: #000;
 }
-#bloco-direita h3{
+
+#bloco-direita h3 {
     font-size: 38px;
     font-family: 'Poppins', sans-serif;
     font-weight: lighter;
     margin-bottom: 100px;
     margin-right: 20px;
+}
+
+#blocos-abaixo {
+    display: grid;
+}
+
+#primeira-fileira {
+    display: flex;
+}
+
+#imagens img {
+    width: 500px;
+    height: 200px;
 }
