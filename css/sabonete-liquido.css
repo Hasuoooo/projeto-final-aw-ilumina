@@ -1,5 +1,5 @@
-:root{
-    --cor-fundo :#f6dccf;
+:root {
+    --cor-fundo: #f6dccf;
     --fundo: #f6eeea;
     --quadrado: #eed6c4;
     --destaque: #ebc0a0;
@@ -8,74 +8,95 @@
     --marrom: #4a2e1a;
     --texto: #111;
 }
-body{
+
+body {
     font-family: 'Poppins', sans-serif;
     background-color: var(--cor-fundo);
 }
-#cabeçalho{
-    justify-content: flex-start;    
-    border: 10px solid #000000;
+nav{
+    justify-self: start;
+    margin-left: -10px;
+}
+#cabeçalho {
+    width: 1300px;
+    margin: 0px auto;
+    justify-content: flex-start;
     display: grid;
     grid-template-columns: 1fr auto 1fr;
     padding: 10px;
-    justify-items: center;
-    place-items: center;
+    align-items: center;
 }
 
-#titulo{
+#titulo {
     margin: auto;
     font-family: 'Poppins', sans-serif;
+    font-weight: lighter;
     font-size: 35px;
 }
-#busca{
+
+#busca {
     justify-self: end;
 }
-#links{
-    grid-column: 1;
+
+#links {
     list-style: none;
     display: flex;
     flex-direction: row;
     justify-content: flex-start;
+    justify-self: left;
+    padding: 0;
+    margin: 0;
 }
-.links{
+
+.links {
     margin: 10px;
 }
-nav{
+
+nav {
     justify-self: start;
 }
 
-#bloco-principal{
-    width: 90%;
-    min-height: 450px;
-    margin: 20px auto;
+#bloco-principal {
+    background-color: var(--quadrado);
+    width: 1300px;
+    margin: auto;
     display: grid;
-    border: 10px solid #000;
-    grid-template-columns: 1.2fr 1fr;
+    grid-template-columns: 1.5fr 1fr;
 }
-#imagem img{
-    width: 98%;
-    height: 400px;
+
+#imagem img {
+    width: 95%;
+    height: 480px;
     object-fit: cover;
-    object-position: left center;
+    object-position: center;
 }
-#bloco-direita{
+
+#bloco-direita {
     box-sizing: border-box;
     min-height: 390px;
     display: flex;
     flex-direction: column;
 }
-#bloco-direita p{
+
+#bloco-direita p {
     margin-top: auto;
+    margin-right: 5px;
 }
-#botoes-bloco-principal{
+
+#botoes-bloco-principal {
     display: flex;
     justify-content: space-between;
     align-items: center;
     margin: 20px;
 }
+
 a {
     color: #000;
 }
-#bloco-direita h1{
-    align-items: stretch;
+#bloco-direita h3{
+    font-size: 38px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: lighter;
+    margin-bottom: 100px;
+    margin-right: 20px;
 }
