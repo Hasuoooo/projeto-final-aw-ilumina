@@ -7,24 +7,27 @@
     --botao: #876e3f;
     --marrom: #4a2e1a;
     --texto: #111;
+    --fonte: 'Poppins', sans-serif;
 }
+
 body {
-    font-family: 'Poppins', sans-serif;
+    font-family: var(--fonte);
     background-color: var(--cor-fundo);
 }
-#padronizacao{
+
+#padronizacao {
     width: 1300px;
-    margin: 0px auto;
+    max-width: calc(100% - 30px);
+    margin: 0 auto;
     align-items: center;
     align-content: center;
 }
+
 nav {
     justify-self: start;
     margin-left: -20px;
 }
-#busca{
-    margin-right: 15px;
-}
+
 #cabeçalho {
     width: 100%;
     justify-content: flex-start;
@@ -33,17 +36,19 @@ nav {
     padding: 10px;
     align-items: center;
     margin-right: -10px;
+    box-sizing: border-box;
 }
 
 #titulo {
     margin: auto;
-    font-family: 'Poppins', sans-serif;
+    font-family: var(--fonte);
     font-weight: lighter;
     font-size: 35px;
 }
 
 #busca {
     justify-self: end;
+    margin-right: 15px;
 }
 
 #links {
@@ -58,10 +63,6 @@ nav {
 
 .links {
     margin: 10px;
-}
-
-nav {
-    justify-self: start;
 }
 
 #bloco-principal {
@@ -101,9 +102,10 @@ nav {
 a {
     color: #000;
 }
+
 #bloco-direita h3 {
     font-size: 38px;
-    font-family: 'Poppins', sans-serif;
+    font-family: var(--fonte);
     font-weight: lighter;
     margin-bottom: 100px;
     margin-right: 20px;
@@ -111,12 +113,13 @@ a {
 
 #blocos-abaixo {
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
 }
 
 #primeira-fileira {
+    grid-column: 1 / -1;
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     justify-content: space-between;
 }
 
@@ -124,11 +127,37 @@ a {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
+    align-items: flex-start;
     width: 100%;
     gap: 20px;
+    padding: 10px;
+    box-sizing: border-box;
 }
-#imagens img{
+
+#imagens img {
+    flex: 1;
+    min-width: 0;
     margin-top: 35px;
     object-fit: cover;
-    width: 32%;
+}
+
+#imagens img:nth-child(1),
+#imagens img:nth-child(3) {
+    height: 350px;
+}
+
+#imagens img:nth-child(2) {
+    height: 500px;
+}
+
+#primeira-imagem-1f {
+    font-family: var(--fonte);
+    margin-top: -180px;
+}
+
+#primeira-imagem-1f h5 {
+    font-weight: lighter;
+    margin-bottom: -5px;
+    font-size: 25px;
+    max-width: 300px;
 }
