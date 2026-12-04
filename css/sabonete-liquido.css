@@ -22,7 +22,12 @@ body {
     align-items: center;
     align-content: center;
 }
-
+#cab{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: var(--fundo);
+}
 nav {
     justify-self: start;
     margin-left: -20px;
@@ -189,6 +194,7 @@ a {
 }
 
 #segunda-imagem-1f {
+    display: grid;
     width: 100%;
     grid-column: 2;
     margin-top: -10px;
@@ -200,4 +206,11 @@ a {
     line-height: 1.2;
     margin: 0;
     width: 100%;
+}
+#segunda-imagem-1f a:first-of-type {
+    justify-self: start;
+}
+#segunda-imagem-1f a:last-of-type {
+    justify-self: end;
+    margin-top: -25px;
 }
