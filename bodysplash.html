@@ -1,100 +1,116 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ilumina | Dicas de produtos corporais.</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ilumina | Dicas de produtos corporais</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/body_splash.css">
 </head>
-<body>
 
-  <header>
-    <div class="container topo">
-      <a class="voltar" href="pagina_inicial.html">Voltar para a página principal</a>
+<body id="topo">
+  <header class="cabecalho">
+    <nav class="navbar container">
+      <div class="menu">
+        <a href="pagina_inicial.html" class="ativo">Ver tudo</a>
+        <a href="hidratante.html">Hidratantes</a>
+        <a href="bodysplash.html">Body Splash</a>
+        <a href="perfume.html">Perfumes</a>
+        <a href="#">Óleo</a>
+      </div>
 
-      <nav>
-        <ul>
-          <li><a href="#">Perfumes</a></li>
-          <li><a href="#">Body splash</a></li>
-          <li><a href="#">Hidratantes</a></li>
-          <li><a href="#">Óleo corporal</a></li>
-          <li><a href="#">Sabonete líquido</a></li>
-        </ul>
-      </nav>
-    </div>
+      <a href="pagina_inicial.html" class="logo">ilumina</a>
+
+      <button class="botao_busca" type="button">
+        <img src="img/482631.png" alt="Buscar">
+      </button>
+    </nav>
   </header>
 
-  <main>
-    <div class="central">
-        <img class="imagem-grande" src="banner.jpg" alt="Frascos de body splash">
-        <div>
-          <h1>Body splash: perfume leve para o dia inteiro</h1>
-          <p>Fragrância suave, com menos álcool e mais frescor. Ela perfuma sem 
-            pesar e deixa a pele com cheirinho de limpeza durante o dia.</p>
-          <p>Feito para o <strong>dia a dia</strong>: dá para aplicar mais de uma vez, no corpo todo, 
-            sem enjoar.</p>
-          <a class="botao" href="#produtos">Ver os produtos</a>
-      </div>
-    </div>
+  <main class="container">
 
-    <section id="produtos">
-      <div class="container">
-        <h2 class="titulo-secao">Novidades em body splash</h2>
-        <p class="subtitulo">Conheça os cheiros mais pedidos e escolha o seu favorito.</p>
-
-        <div class="grade">
-          <section class="cartao">
-            <div class="foto">
-              <img src="laranja.jpg" alt="Body splash Laranja e Gengibre">
-            </div>
-            <div class="cartao-texto">
-              <span class="tag">Cítrico</span>
-              <h3>Laranja Gengibre</h3>
-              <p>Fresquinho e energizante. Ótimo para o calor e para usar depois do banho.</p>
-            </div>
-          </section>
-
-          <section class="cartao">
-            <div class="foto">
-              <img src="cereja.jpg" alt="Body splash Flor de Cerejeira">
-            </div>
-            <div class="cartao-texto">
-              <span class="tag">Floral</span>
-              <h3>Flor de Cerejeira</h3>
-              <p>Cheiro delicado e romântico, que combina com encontros e passeios.</p>
-            </div>
-          </section>
-
-          <section class="cartao">
-            <div class="foto">
-              <img src="baunilha.webp" alt="Body splash Céu de Baunilha">
-            </div>
-            <div class="cartao-texto">
-              <span class="tag">Doce</span>
-              <h3>Céu de Baunilha</h3>
-              <p>Aconchegante e marcante. Dura mais tempo e funciona bem à noite.</p>
-            </div>
-          </section>
-        </div>
+    <section class="destaque">
+      <img src="img/banner.jpg" alt="Frascos de body splash">
+      <div class="destaque_texto">
+        <h1>Body splash: perfume leve para o dia inteiro</h1>
+        <p>Fragrância suave, com menos álcool e mais frescor. Ela perfuma sem pesar e deixa a pele com cheirinho de
+          limpeza durante o dia.</p>
+        <p>Feito para o <strong>dia a dia</strong>: dá para aplicar mais de uma vez, no corpo todo, sem enjoar.</p>
+        <a href="#produtos" class="botao">Ver os produtos</a>
       </div>
     </section>
 
-    <section>
-      <div class="container dicas">
-        <h2 class="titulo-secao">Dicas para usar melhor</h2>
-        <ul>
-          <li><strong>Aplique na pele úmida</strong> logo depois do banho, o cheiro fixa melhor.</li>
-          <li><strong>Borrife a 15 cm de distância,</strong> assim o produto se espalha por igual e não mancha a roupa.</li>
-          <li><strong>Use hidratante sem cheiro por baixo</strong>, a pele hidratada segura a fragrância por mais tempo.</li>
-          <li><strong>Leve o frasco na bolsa</strong>, reaplique durante o dia, porque o body splash é mais leve que o perfume.</li>
-        </ul>
+    <section id="produtos" class="produtos">
+      <h2>Novidades em body splash</h2>
+      <p>Conheça os cheiros mais pedidos e escolha o seu favorito.</p>
+
+      <div class="grade">
+        <section class="cartao">
+          <img src="img/laranja.jpg" alt="Body splash Laranja e Gengibre">
+          <h3>Laranja Gengibre</h3>
+          <p>Fresquinho e energizante. Ótimo para o calor e para usar depois do banho.</p>
+          <a href="#">Leia mais</a>
+        </section>
+
+        <section class="cartao">
+          <img src="img/cereja.jpg" alt="Body splash Flor de Cerejeira">
+          <h3>Flor de Cerejeira</h3>
+          <p>Cheiro delicado e romântico, que combina com encontros e passeios.</p>
+          <a href="#">Leia mais</a>
+        </section>
+
+        <section class="cartao">
+          <img src="img/baunilha.webp" alt="Body splash Céu de Baunilha">
+          <h3>Céu de Baunilha</h3>
+          <p>Aconchegante e marcante. Dura mais tempo e funciona bem à noite.</p>
+          <a href="#">Leia mais</a>
+        </section>
+
+        <section class="cartao">
+          <img src="img/lavanda.webp" alt="Body splash Lavanda Relax">
+          <h3>Lavandinha</h3>
+          <p>Calmante e suave, ideal para fechar o dia depois do banho.</p>
+          <a href="#">Leia mais</a>
+        </section>
+
+        <section class="cartao">
+          <img src="img/coco.webp" alt="Body splash Coco Tropical">
+          <h3>Coco Tropical</h3>
+          <p>Cheiro de verão que lembra praia e combina com pele bronzeada.</p>
+          <a href="#">Leia mais</a>
+        </section>
+
+        <section class="cartao">
+          <img src="img/frutas.webp" alt="Body splash Frutas Vermelhas">
+          <h3>Frutas Vermelhas</h3>
+          <p>Doce e vibrante, com notas de morango e framboesa para o dia a dia.</p>
+          <a href="#">Leia mais</a>
+        </section>
       </div>
     </section>
+    
   </main>
 
-  <footer>
-    <a class="voltar" href="#">Voltar ao topo</a>
-    <p>© 2026 · Ilumina</p>
+  <footer class="rodape container">
+    <div class="rodape_menu">
+    <a href="perfume.html">Perfumes</a>
+    <a href="bodysplash.html">Body Splash</a>
+    <a href="hidratante.html">Hidratantes</a>
+    <a href="sabonete-liquido.html">Sabonete Líquido</a>
+    <a href="#">Óleo Corporal</a>
+  </div>
+
+    <a href="pagina_inicial.html" class="logo">ilumina</a>
+    <p>
+      <a href="https://www.instagram.com/ilumina.dicas" target="_blank">@ilumina.dicas</a>
+    </p>
+    <p>© 2026 · Ilumina · <a href="#topo">Voltar ao topo</a></p>
   </footer>
 
 </body>
+
 </html>
