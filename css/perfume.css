@@ -200,3 +200,45 @@ img.imagem {
   width: 22px;
   height: 22px;
 }
+/* Largura igual no site todo */
+header {
+  padding: 20px 0;
+}
+
+.navbar, .destaque, main, .rodape {
+  width: 85%;
+  max-width: 1280px;
+}
+
+/* Imagens maiores */
+.destaque img.imagem {
+  height: 600px;
+}
+
+.card img.baixa {
+  height: 390px;
+}
+
+.card img.alta {
+  height: 510px;
+}
+
+/* Botão Entrar */
+.navbar .botao_login {
+  background-color: var(--marrom);
+  color: white;
+  padding: 10px 24px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.navbar .botao_login:hover {
+  background-color: var(--marrom-escuro);
+}
+
+/* Lupa dentro de um círculo */
+.navbar .icone_busca {
+  background-color: var(--claro);
+  padding: 11px;
+  border-radius: 50%;
+}
