@@ -1,0 +1,202 @@
+:root {
+  --fundo: #F3EEE6;
+  --claro: #E9E0D2;
+  --texto: #2E2924;
+  --cinza: #5A5046;
+  --marrom: #5E4C3A;
+  --marrom-escuro: #4A3C2E;
+  --linha: #CDBA98;
+  --fonte: "Poppins", sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: var(--fundo);
+  color: var(--texto);
+  font-family: var(--fonte);
+}
+
+a {
+  color: var(--texto);
+}
+
+a:hover {
+  color: var(--linha);
+}
+
+.faixa {
+  margin: 0;
+  padding: 10px;
+  background-color: var(--claro);
+  text-align: center;
+}
+
+header, footer {
+  text-align: center;
+  padding: 20px;
+}
+
+.logo {
+  font-size: 36px;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin: 20px 0;
+}
+
+nav a {
+  text-decoration: none;
+}
+
+input {
+  padding: 8px;
+  border: 1px solid var(--linha);
+}
+
+button {
+  padding: 8px 16px;
+  border: none;
+  background-color: var(--marrom);
+  color: white;
+}
+
+button:hover {
+  background-color: var(--marrom-escuro);
+}
+
+.destaque {
+  display: flex;
+  max-width: 1100px;
+  margin: 0 auto;
+  background-color: var(--claro);
+}
+
+.destaque .imagem {
+  width: 60%;
+  height: 500px;
+}
+
+.destaque-texto {
+  width: 40%;
+  padding: 30px;
+}
+
+.destaque-texto a, .card a {
+  margin-right: 20px;
+  font-size: 13px;
+}
+
+.imagem {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--linha);
+}
+
+main {
+  display: flex;
+  gap: 30px;
+  max-width: 1100px;
+  margin: 40px auto;
+}
+
+.coluna {
+  flex: 1;
+}
+
+.card {
+  margin-bottom: 40px;
+}
+
+.baixa {
+  height: 300px;
+}
+
+.alta {
+  height: 420px;
+}
+
+img.imagem {
+  width: 100%;
+  object-fit: cover;
+}
+
+.destaque img.imagem {
+  width: 60%;
+}
+
+.rodape {
+  max-width: 1100px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+.rodape_menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding: 20px 0;
+  margin-bottom: 40px;
+  border-top: 1px solid #CDBA98;
+  border-bottom: 1px solid #CDBA98;
+}
+
+.rodape a {
+  color: #2E2924;
+  text-decoration: none;
+}
+
+.rodape_menu a {
+  text-transform: uppercase;
+}
+
+.rodape .logo {
+  font-size: 36px;
+}
+
+.rodape p {
+  font-size: 13px;
+}
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.menu {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 13px;
+}
+
+.navbar a {
+  text-decoration: none;
+}
+
+.navbar .logo {
+  font-size: 36px;
+}
+
+.icones_nav {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 15px;
+}
+
+.icone_busca {
+  width: 22px;
+  height: 22px;
+}
