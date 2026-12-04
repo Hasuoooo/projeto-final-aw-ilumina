@@ -60,3 +60,22 @@ img {
 .titulo_secao p {
     color: var(--cinza);
 }
+
+.cabecalho {
+    position: sticky;   
+    top: 0;
+    z-index: 10;              
+    background: var(--fundo);
+    border-bottom: 1px solid var(--linha);
+}
+
+.navbar {
+    display: flex;
+    align-items: center;      
+    padding: 18px 0;
+}
+
+.menu {
+    flex: 1
+}
+    
