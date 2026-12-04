@@ -1,18 +1,18 @@
 :root {
-    --cor-fundo: #f6dccf;
-    --fundo: #f6eeea;
-    --quadrado: #eed6c4;
-    --destaque: #ebc0a0;
-    --dourado: #d4a37c;
-    --botao: #876e3f;
-    --marrom: #4a2e1a;
-    --texto: #111;
-    --fonte: 'Poppins', sans-serif;
+    --fundo: #F3EEE6;
+    --claro: #E9E0D2;
+    --texto: #2E2924;
+    --cinza: #5A5046;
+    --marrom: #5E4C3A;
+    --marrom-escuro: #4A3C2E;
+    --linha: #CDBA98;
+    --fonte: "Poppins", sans-serif;
 }
 
 body {
     font-family: var(--fonte);
-    background-color: var(--cor-fundo);
+    background-color: var(--fundo);
+    color: var(--texto);
 }
 
 #padronizacao {
@@ -66,7 +66,7 @@ nav {
 }
 
 #bloco-principal {
-    background-color: var(--quadrado);
+    background-color: var(--claro);
     width: 100%;
     margin: auto;
     display: grid;
@@ -130,13 +130,12 @@ a {
     gap: 20px;
     align-items: start;
     width: 100%;
-    padding: 10px;
+    padding: 0px;
     box-sizing: border-box;
 }
 
 #imagens img {
     width: 100%;
-    min-width: 0;
     margin-top: 35px;
     object-fit: cover;
 }
@@ -160,15 +159,15 @@ a {
 #primeira-imagem-1f {
     grid-column: 1;
     font-family: var(--fonte);
-    margin-top: -180px;
+    margin-top: -210px;
     display: grid;
     grid-template-columns: 1fr 1fr;
     align-items: center;
 }
 
 #primeira-imagem-1f h5 {
-    font-weight: lighter;
-    margin-bottom: -5px;
+    font-weight: 450;
+    margin-bottom: -65px;
     font-size: 25px;
     max-width: 300px;
     grid-column: 1 / -1;
@@ -176,6 +175,9 @@ a {
 
 #primeira-imagem-1f p {
     grid-column: 1 / -1;
+}
+#primeira-imagem-1f a{
+    margin-top: -110px;
 }
 
 #primeira-imagem-1f a:first-of-type {
@@ -187,5 +189,15 @@ a {
 }
 
 #segunda-imagem-1f {
+    width: 100%;
     grid-column: 2;
+    margin-top: -10px;
+}
+#segunda-imagem-1f h5{
+    font-family: var(--fonte);
+    font-size: 28px;
+    font-weight: 450;
+    line-height: 1.2;
+    margin: 0;
+    width: 100%;
 }
