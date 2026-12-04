@@ -1,12 +1,12 @@
 :root {
-  --fundo-hero: #f6dccf;
-  --fundo: #f6eeea;
-  --quadrado: #eed6c4;
-  --destaque: #ebc0a0;
-  --dourado: #d4a37c;
-  --botao: #876e3f;
-  --marrom: #4a2e1a;
-  --texto: #111;
+  --fundo: #F3EEE6;
+  --claro: #E9E0D2;
+  --texto: #2E2924;
+  --cinza: #5A5046;
+  --marrom: #5E4C3A;
+  --marrom-escuro: #4A3C2E;
+  --linha: #CDBA98;
+  --fonte: "Poppins", sans-serif;
 }
 
 * {
@@ -18,7 +18,7 @@
 body {
   background-color: var(--fundo);
   color: var(--texto);
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--fonte);
   font-size: 14px;
   line-height: 1.5;
 }
@@ -28,16 +28,14 @@ a {
   text-decoration: none;
 }
 
-/* ---------- Faixa do topo ---------- */
 .faixa {
-  background-color: var(--destaque);
-  color: var(--marrom);
+  background-color: var(--claro);
+  color: var(--cinza);
   text-align: center;
   padding: 10px;
   font-size: 12px;
 }
 
-/* ---------- Cabeçalho ---------- */
 .cabecalho {
   position: sticky;
   top: 0;
@@ -51,9 +49,10 @@ a {
 }
 
 .logo {
-  font-family: "Playfair Display", serif;
-  font-size: 32px;
-  color: var(--marrom);
+  font-family: var(--fonte);
+  font-weight: 500;
+  font-size: 30px;
+  color: var(--texto);
 }
 
 .menu {
@@ -64,8 +63,12 @@ a {
   margin-top: 10px;
 }
 
+.menu a {
+  color: var(--texto);
+}
+
 .menu a:hover {
-  color: var(--dourado);
+  color: var(--marrom);
   text-decoration: underline;
 }
 
@@ -74,26 +77,24 @@ a {
   height: 36px;
   border: none;
   border-radius: 50%;
-  background-color: var(--destaque);
+  background-color: var(--claro);
   cursor: pointer;
 }
 
 .busca:hover {
-  background-color: var(--botao);
+  background-color: var(--linha);
 }
 
-/* ---------- Conteúdo ---------- */
 .conteudo {
   max-width: 1100px;
   margin: 0 auto;
   padding: 0 20px;
 }
 
-/* ---------- Placeholders de imagem ---------- */
 .imagem,
 .destaque-imagem {
-  background-color: var(--quadrado);
-  color: var(--marrom);
+  background-color: var(--linha);
+  color: var(--cinza);
   font-size: 11px;
   letter-spacing: 1px;
 
@@ -113,7 +114,7 @@ a {
 .destaque {
   display: grid;
   grid-template-columns: 1fr;
-  background-color: var(--fundo-hero);
+  background-color: var(--claro);
   margin-top: 20px;
 }
 
@@ -130,11 +131,11 @@ a {
 }
 
 .destaque-texto h1 {
-  font-family: "Playfair Display", serif;
-  font-weight: 400;
-  font-size: 32px;
-  line-height: 1.1;
-  color: var(--marrom);
+  font-family: var(--fonte);
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 1.2;
+  color: var(--texto);
 }
 
 /* ---------- Cards ---------- */
@@ -152,15 +153,16 @@ a {
 }
 
 .card h2 {
-  font-family: "Playfair Display", serif;
-  font-weight: 400;
-  font-size: 26px;
-  line-height: 1.1;
+  font-family: var(--fonte);
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 1.2;
   margin: 10px 0;
-  color: var(--marrom);
+  color: var(--texto);
 }
 
 .card p {
+  color: var(--texto);
   margin-bottom: 10px;
 }
 
@@ -176,7 +178,7 @@ a {
 }
 
 .info a:hover {
-  color: var(--botao);
+  color: var(--marrom-escuro);
 }
 
 .cards-texto {
@@ -193,19 +195,21 @@ a {
   gap: 10px;
   margin-top: 40px;
   padding: 15px 0;
-  border-top: 1px solid var(--dourado);
-  border-bottom: 1px solid var(--dourado);
+  border-top: 1px solid var(--linha);
+  border-bottom: 1px solid var(--linha);
 }
 
 .categorias a {
-  font-family: "Playfair Display", serif;
-  font-size: 15px;
+  font-family: var(--fonte);
+  font-size: 14px;
+  color: var(--marrom);
 }
 
 .categorias a:hover {
-  color: var(--botao);
+  color: var(--marrom-escuro);
 }
 
+/* ---------- Rodapé ---------- */
 .rodape {
   display: flex;
   flex-direction: column;
@@ -213,10 +217,11 @@ a {
   gap: 12px;
   padding: 40px 20px;
   font-size: 12px;
+  color: var(--cinza);
   text-align: center;
 }
 
 .rodape a:hover {
-  color: var(--botao);
+  color: var(--marrom-escuro);
   text-decoration: underline;
 }
