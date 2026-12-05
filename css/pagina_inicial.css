@@ -241,6 +241,45 @@ img {
     color: var(--cinza);
 }
 
+#texto_dica_destaque .botao {
+    margin-top: 12px;          
+}
+
+.cards_ultimas_dicas {
+    display: flex;
+    gap: 28px;
+}
+
+.dica {
+    flex: 1;
+}
+
+.dica img{
+    width: 100%;
+    margin-bottom: 20px;
+    border-radius: 15px;
+}
+
+.dica h3 {
+    margin-bottom: 8px;
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 1.3;
+}
+
+.dica p {
+    color: var(--cinza);
+    font-size: 15px;
+}
+
+.dica .etiqueta_dica {
+    margin-bottom: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--cinza);
+}
+
+
 
 
     
