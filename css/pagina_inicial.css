@@ -81,5 +81,42 @@ img {
     gap: 38px;
 }
 
+.menu a {
+  display: block;
+  padding: 6px 0;
+  border-bottom: 2px solid transparent;   
+  font-size: 14px;
+  font-weight: 500;
+  transition: border-color 0.3s;         
+}
+
+.menu a:hover,
+.menu a.ativo {
+  border-bottom-color: var(--cinza);    
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 24px;
+}
+
+.icones_nav {
+  flex: 1;                    
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;  
+  gap: 24px;
+}
+
+.icone_busca {
+    height: 22px;
+    width: 22px;
+    cursor: pointer;
+}
+
+
+
+
 
     
