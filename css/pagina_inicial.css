@@ -114,9 +114,9 @@ img {
   gap: 24px;
 }
 
-.icone_busca {
-    height: 22px;
-    width: 22px;
+.icone_logo {
+    height: 60px;
+    width: 60px;
     cursor: pointer;
 }
 
@@ -203,6 +203,42 @@ img {
     font-size: 20px;
     font-weight: 500;
     line-height: 1.3;
+}
+
+.container_dica_destaque {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;   
+    gap: 72px;
+
+}
+
+#oleo_paixao img {
+    width: 100%;
+    border-radius: 25px;
+}
+
+#oleo_paixao {
+    flex: 1;
+}
+
+#texto_dica_destaque {
+    flex: 1;
+}
+
+#texto_dica_destaque h2 {
+    margin-bottom: 20px;
+    font-size: 38px;
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+#texto_dica_destaque p {
+    margin-bottom: 16px;
+    color: var(--cinza);
 }
 
 
