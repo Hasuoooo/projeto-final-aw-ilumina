@@ -1,4 +1,4 @@
-root {
+:root {
   --fundo: #F3EEE6;
   --claro: #E9E0D2;
   --texto: #2E2924;
@@ -28,6 +28,7 @@ ul {
 }
 
 img {
+  object-fit: cover;
   display: block;
   width: 100%;
 }
@@ -50,11 +51,17 @@ a[target="_blank"] {
 }
 
 a[href="login.html"] {
-  background-color: var(--marrom);
-  color: var(--fundo);
-  padding: 8px 20px;
-  border-radius: 20px;
-  font-size: 13px;
+  display: inline-block;
+  padding: 12px 26px;                 
+  background: var(--marrom);          
+  color: var(--fundo);                
+  border: none;
+  border-radius: 4px;                
+  font-family: var(--fonte);
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s; 
 }
 
 a[href="login.html"]:hover {
@@ -114,11 +121,9 @@ header {
 }
 
 .icone_busca {
-  width: 36px;
-  height: 36px;
+  width: 70px;
+  height: 70px;
   padding: 8px;
-  border-radius: 50%;
-  background-color: var(--claro);
 }
 
 .destaque {
@@ -130,8 +135,8 @@ header {
 }
 
 .destaque .imagem {
-  width: 60%;
-  height: 460px;
+  width: 50%;
+  height: 500px;
 }
 
 .destaque-texto {
