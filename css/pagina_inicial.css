@@ -444,6 +444,11 @@ body.modo-escuro .banner_principal {
   max-height: 550px;
   object-fit: cover;
   border-radius: 25px;
+  transition: transform 0.3s;
+}
+
+.sobre_nos_foto:hover img {
+  transform: scale(1.03);
 }
 
 .lista_avaliacoes {
@@ -461,6 +466,11 @@ body.modo-escuro .banner_principal {
   border-radius: 4px;
   background: var(--claro);
   text-align: center;
+  transition: transform 0.26s;
+}
+
+.avaliacao:hover {
+    transform: translateY(-4px);
 }
 
 .avaliacao p {
