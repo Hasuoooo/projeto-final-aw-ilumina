@@ -1,0 +1,166 @@
+:root {
+  --fundo: #f3eee6;
+  --claro: #e9e0d2;
+  --texto: #2e2924;
+  --cinza: #5a5046;
+  --marrom: #5e4c3a;
+  --marrom-escuro: #4a3c2e;
+  --linha: #cdba98;
+  --fonte: "Poppins", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--fundo);
+  color: var(--texto);
+  font-family: var(--fonte);
+}
+
+.pagina_login {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.logo {
+  margin-bottom: 30px;
+  color: var(--texto);
+  font-size: 42px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.cartao_login {
+  width: 100%;
+  max-width: 440px;
+  padding: 42px;
+  background-color: var(--claro);
+  border: 1px solid var(--linha);
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(46, 41, 36, 0.08);
+}
+
+.cabecalho_login {
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.cabecalho_login h1 {
+  margin-bottom: 8px;
+  font-size: 27px;
+  font-weight: 600;
+}
+
+.cabecalho_login p {
+  color: var(--cinza);
+  font-size: 14px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.campo label {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.campo input {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid var(--linha);
+  border-radius: 8px;
+  outline: none;
+  background-color: var(--fundo);
+  color: var(--texto);
+  font-family: var(--fonte);
+  font-size: 14px;
+}
+
+.campo input:focus {
+  border-color: var(--marrom);
+}
+
+.botao_principal {
+  width: 100%;
+  padding: 13px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--marrom);
+  color: var(--fundo);
+  font-family: var(--fonte);
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.botao_principal:hover {
+  background-color: var(--marrom-escuro);
+}
+
+.alternar_formulario {
+  margin-top: 22px;
+  color: var(--cinza);
+  font-size: 13px;
+  text-align: center;
+}
+
+.alternar_formulario button {
+  border: none;
+  background: none;
+  color: var(--marrom);
+  font-family: var(--fonte);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.alternar_formulario button:hover {
+  text-decoration: underline;
+}
+
+.mensagem {
+  margin-top: 10px;
+  font-size: 13px;
+  text-align: center;
+}
+
+.voltar {
+  display: block;
+  margin-top: 25px;
+  color: var(--cinza);
+  font-size: 13px;
+  text-align: center;
+}
+
+.voltar:hover {
+  color: var(--marrom);
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 480px) {
+  .cartao_login {
+    padding: 30px 22px;
+  }
+
+  .cabecalho_login h1 {
+    font-size: 23px;
+  }
+}
