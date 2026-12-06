@@ -320,30 +320,162 @@ h1, h2, h3 {
     color: var(--linha);
 }
 
+@media (max-width: 1000px) {
 
-@media (max-width: 800px) {
     .navbar {
         grid-template-columns: 1fr;
         justify-items: center;
+        gap: 15px;
     }
 
-    .botao_busca {
-        justify-self: center;
-        margin-top: 15px;
+    .menu {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px 18px;
     }
 
-    .destaque,
+    .logo {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .icones_nav {
+        grid-column: 1;
+        grid-row: 3;
+        justify-content: center;
+    }
+
+    .destaque {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .grade {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .rodape_colunas {
+        flex-wrap: wrap;
+        gap: 35px;
+    }
+
+}
+@media (max-width: 600px) {
+
+    .container {
+        max-width: calc(100% - 30px);
+    }
+
+    .cab {
+        width: 95%;
+    }
+
+    .navbar {
+        padding: 15px 0;
+        gap: 12px;
+    }
+
+    .menu {
+        gap: 8px 14px;
+    }
+
+    .menu a {
+        font-size: 12px;
+    }
+
+    .logo {
+        font-size: 27px;
+    }
+
+    .icone_busca {
+        width: 40px;
+        height: 40px;
+    }
+
+    .botao_login {
+        padding: 9px 18px;
+        font-size: 13px;
+    }
+
+    .destaque {
+        grid-template-columns: 1fr;
+    }
+
+    .destaque img {
+        height: 250px;
+        object-fit: cover;
+    }
+
+    .destaque_texto {
+        padding: 20px;
+    }
+
+    .destaque h1 {
+        font-size: 25px;
+    }
+
     .grade {
         grid-template-columns: 1fr;
+        gap: 25px;
     }
 
     .cartao:nth-child(3n + 2) {
         margin-top: 0;
     }
 
-    .rodape_menu {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px;
+    .cartao h3 {
+        font-size: 20px;
     }
+
+    .artigo {
+        padding: 25px 18px;
+        border-radius: 12px;
+    }
+
+    .artigo h1 {
+        font-size: 28px;
+    }
+
+    .artigo h2 {
+        font-size: 21px;
+        margin-top: 30px;
+    }
+
+    .artigo p {
+        font-size: 16px;
+    }
+
+    .artigo img {
+        height: auto;
+        max-height: 400px;
+        object-fit: cover;
+    }
+
+    .rodape {
+        padding: 35px 0 20px;
+    }
+
+    .rodape_colunas {
+        flex-direction: column;
+        gap: 25px;
+        padding-bottom: 25px;
+    }
+
+    .rodape_marca {
+        max-width: 100%;
+    }
+
+    .rodape_marca p {
+        font-size: 14px;
+    }
+
+    .rodape_icone {
+        width: 50px;
+        height: 50px;
+    }
+
+    .copyright {
+        font-size: 12px;
+        padding-top: 20px;
+    }
+
 }
