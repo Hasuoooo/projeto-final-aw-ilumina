@@ -230,7 +230,7 @@ body.modo-escuro .banner_principal {
 
 .categoria img {
   width: 80%;
-  transition: opacity 0.3s;
+  transition: opacity 0.3s, transform 0.3s;
   border-radius: 15px;
   margin: 0 auto 16px;
 }
@@ -241,12 +241,18 @@ body.modo-escuro .banner_principal {
 
 .categoria:hover img {
   opacity: 0.85;
+  transform: scale(1.1);
 }
 
 .categoria h3 {
   font-size: 20px;
   font-weight: 500;
   line-height: 1.3;
+  transition: color 0.25s;
+}
+
+.categoria:hover h3 {
+  color: var(--marrom);
 }
 
 .container_dica_destaque {
@@ -261,6 +267,11 @@ body.modo-escuro .banner_principal {
 #oleo_paixao img {
   width: 100%;
   border-radius: 25px;
+  transition: transform 0.3s; 
+}
+
+#oleo_paixao:hover img {
+  transform: scale(1.03);
 }
 
 #oleo_paixao {
@@ -288,19 +299,37 @@ body.modo-escuro .banner_principal {
   margin-top: 12px;
 }
 
+.carrossel_janela {
+  width: 100%;
+  overflow: hidden;
+}
+
 .cards_ultimas_dicas {
   display: flex;
   gap: 28px;
+  transition: transform 0.4s ease;
 }
 
 .dica {
-  flex: 1;
+  flex: 0 0 calc((100% - 56px) / 3);
+  transition: transform 0.25s;
+}
+
+.dica:hover {
+  transform: translateY(-4px);
 }
 
 .dica img {
   width: 100%;
   margin-bottom: 20px;
   border-radius: 15px;
+  object-fit: cover;
+  transition: transform 0.3s;
+  aspect-ratio: 4 / 4.2;
+}
+
+.dica:hover img {
+  transform: scale(1.04);
 }
 
 .dica h3 {
@@ -308,6 +337,11 @@ body.modo-escuro .banner_principal {
   font-size: 22px;
   font-weight: 500;
   line-height: 1.3;
+  transition: color 0.25s;
+}
+
+.dica:hover h3 {
+  color: var(--marrom);
 }
 
 .dica p {
@@ -320,6 +354,65 @@ body.modo-escuro .banner_principal {
   font-size: 13px;
   font-weight: 500;
   color: var(--cinza);
+}
+
+.carrossel_controles {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.carrossel_btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--marrom);
+  color: var(--fundo);
+  border: none;
+  font-family: var(--fonte);
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.carrossel_btn:hover {
+  background: var(--marrom-escuro);
+  transform: scale(1.06);
+}
+
+.carrossel_indicadores {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.carrossel_ponto {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: none;
+  background: var(--linha);
+  cursor: pointer;
+}
+
+.carrossel_ponto.ativo {
+  background: var(--marrom);
+}
+
+.aparecer {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.aparecer.mostrar {
+  opacity: 1;
+  transform: translateY(0);
 }
 
 .sobre_nos {
@@ -351,6 +444,11 @@ body.modo-escuro .banner_principal {
   max-height: 550px;
   object-fit: cover;
   border-radius: 25px;
+  transition: transform 0.3s;
+}
+
+.sobre_nos_foto:hover img {
+  transform: scale(1.03);
 }
 
 .lista_avaliacoes {
@@ -368,6 +466,11 @@ body.modo-escuro .banner_principal {
   border-radius: 4px;
   background: var(--claro);
   text-align: center;
+  transition: transform 0.26s;
+}
+
+.avaliacao:hover {
+    transform: translateY(-4px);
 }
 
 .avaliacao p {
