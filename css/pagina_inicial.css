@@ -142,10 +142,14 @@ img {
     background-color 0.2s;
 }
 
+.botao_tema:hover {
+    transform: scale(1.08);
+}
 .icone_logo {
   height: 60px;
   width: 60px;
   cursor: pointer;
+  transition: transform 0.25s;
 }
 
 .banner_principal {
@@ -153,6 +157,12 @@ img {
   min-height: 640px;
   display: flex;
   align-items: center;
+}
+
+body.modo-escuro .banner_principal {
+  background:
+    linear-gradient(rgba(28, 25, 23, 0.72), rgba(28, 25, 23, 0.72)),
+    url('../img/banner.jpg') right center / cover no-repeat;
 }
 
 .banner_conteudo {
