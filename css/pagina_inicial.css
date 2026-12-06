@@ -209,6 +209,7 @@ body.modo-escuro .banner_principal {
 .botao:hover,
 .botao_login:hover {
   background: var(--marrom-escuro);
+  transform: translateY(-2px);
 }
 
 .categorias_dicas {
@@ -219,7 +220,13 @@ body.modo-escuro .banner_principal {
 .categoria {
   flex: 1;
   text-align: center;
+  transition: transform 0.25s;
 }
+
+.categoria:hover {
+  transform: translateY(-4px);
+}
+
 
 .categoria img {
   width: 80%;
