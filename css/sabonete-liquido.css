@@ -8,7 +8,9 @@
   --linha: #cdba98;
   --fonte: "Poppins", sans-serif;
 }
-
+body{
+    background-color: var(--fundo);
+}
 body.modo-escuro {
   --fundo: #1c1917;
   --claro: #292421;
@@ -29,29 +31,32 @@ ul {
   margin-left: -80px;
 }
 
-.container {
-  width: 90%;
-  max-width: 1200px;
-  margin: 0 auto;
-}
-
 .cabecalho {
   position: sticky;
   top: 0;
+  margin-top: -10px;
   z-index: 10;
   background: var(--fundo);
   border-bottom: 1px solid var(--linha);
+  font-family: var(--fonte);
+}
+.container {
+  top: 0;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
 }
 .cabecalho a{
     text-decoration: none;
 }
-.navbar {
+.navbar{
   display: flex;
   align-items: center;
   padding: 18px 0;
 }
 
 .menu {
+    top: 0;
   flex: 1;
   display: flex;
   gap: 28px;
@@ -133,7 +138,7 @@ ul {
   transform: translateY(-2px);
 }
 #padronizacao {
-    width: 1300px;
+    width: 1200px;
     max-width: calc(100% - 30px);
     margin: 0 auto;
     align-items: center;
@@ -342,106 +347,80 @@ a {
     color: var(--texto);
     text-decoration: none;
 }
-/* RODAPÉ */
-#rodape {
-    width: 100%;
-    margin-top: 55px;
-    padding-bottom: 25px;
-    box-sizing: border-box;
+.rodape {
+  padding: 60px 0 24px;
+  background: var(--marrom);
+  color: var(--fundo);
+  font-family: var(--fonte);
 }
-#categorias-rodape {
-    display: flex;
-    width: 100%;
-    box-sizing: border-box;
-    justify-self: stretch;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
-    margin: 0;
-    padding: 20px 0;
-    border-top: 1px solid var(--linha);
-    border-bottom: 1px solid var(--linha);
+
+.rodape_colunas {
+  display: flex;
+  justify-content: space-between;
+  gap: 48px;
+  padding-bottom: 42px;
+  border-bottom: 1px solid rgba(243, 238, 230, 0.3);
 }
-#categorias-rodape a {
-    text-decoration: none;
-    color: var(--texto);
-    font-size: 13px;
-    white-space: nowrap;
+
+.rodape_coluna {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 }
-#identidade-rodape {
-    width: 100%;
-    text-align: center;
-    padding-top: 25px;
+
+.rodape_marca {
+  max-width: 400px;
 }
-#identidade-rodape h2 {
-    font-family: var(--fonte);
-    font-size: 35px;
-    font-weight: 400;
-    margin: 0 0 5px;
+
+.rodape_marca .logo {
+  font-size: 38px;
+  color: var(--fundo);
+  text-decoration: none;
 }
-#identidade-rodape a {
-    text-decoration: none;
+
+.rodape_marca p {
+  max-width: 390px;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--linha);
 }
-#identidade-rodape i {
-    font-size: 23px;
-    font-style: normal;
-    color: var(--marrom);
+
+.rodape_coluna h4 {
+  margin-bottom: 8px;
+  font-size: 17px;
+  font-weight: 600;
 }
-#identidade-rodape p {
-    font-size: 11px;
-    margin-top: 18px;
-    color: var(--cinza);
+
+.rodape_links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 15px;
 }
-/* RESPONSIVIDADE */
-@media (max-width: 768px) {
-    #bloco-principal {
-        grid-template-columns: 1fr;
-    }
-    #imagem img {
-        width: 100%;
-    }
-    #bloco-direita h3 {
-        font-size: 30px;
-        margin-bottom: 30px;
-    }
-    #primeira-fileira,
-    #textos-1f,
-    #imagens,
-    #segunda-fileira {
-        grid-template-columns: 1fr;
-    }
-    #primeira-imagem-1f,
-    #segunda-imagem-1f,
-    #terceira-imagem-1f {
-        grid-column: 1;
-        margin-top: 20px;
-    }
-    #primeira-imagem-1f p,
-    #primeira-imagem-1f a,
-    #terceira-imagem-1f p,
-    #terceira-imagem-1f a {
-        margin-top: 10px;
-    }
-    #segunda-imagem-1f a:last-of-type {
-        margin-top: 10px;
-    }
-    #imagens img,
-    #imagens img:nth-child(1),
-    #imagens img:nth-child(2),
-    #imagens img:nth-child(3) {
-        height: 300px;
-        margin-top: 20px;
-    }
-    .card-2f img,
-    .card-2f:nth-child(1) img,
-    .card-2f:nth-child(2) img,
-    .card-2f:nth-child(3) img {
-        height: 300px;
-    }
-    #categorias-rodape {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px 25px;
-    }
+
+.rodape_links a {
+  color: var(--fundo);
+}
+
+.rodape_links a:hover {
+  text-decoration: underline;
+}
+
+.rodape_instagram {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.rodape_icone {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+}
+
+.copyright {
+  padding-top: 28px;
+  font-size: 15px;
+  text-align: center;
+  color: var(--linha);
 }
