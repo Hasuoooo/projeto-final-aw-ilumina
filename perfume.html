@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -5,161 +6,165 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Perfumes | ilumina</title>
-   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/perfume.css">
 </head>
 
 <body>
 
-  <header>
-    <header class="cabecalho">
-      <div class="cab">
-        <nav class="navbar container">
-          <ul class="menu">
-            <li><a href="pagina_inicial.html" class="ativo">Ver tudo</a></li>
-            <li><a href="hidratante.html">Hidratantes</a></li>
-            <li><a href="bodysplash.html">Body Splash</a></li>
-            <li><a href="perfume.html">Perfumes</a></li>
-            <li><a href="sabonete-liquido.html">Sabonete Líquido</a></li>
-            <li><a href="#">Óleo</a></li>
-            <li><a href="pagina_inicial.html">Sobre</a></li>
-          </ul>
+  <header class="cabecalho">
+    <div class="cab">
+      <nav class="navbar container">
+        <ul class="menu">
+          <li><a href="pagina_inicial.html">Ver tudo</a></li>
+          <li><a href="hidratante.html">Hidratantes</a></li>
+          <li><a href="bodysplash.html">Body Splash</a></li>
+          <li><a href="perfume.html" class="ativo">Perfumes</a></li>
+          <li><a href="sabonete-liquido.html">Sabonete</a></li>
+          <li><a href="oleo.html">Óleo</a></li>
+          <li><a href="pagina_inicial.html">Sobre</a></li>
+        </ul>
 
-          <a href="pagina_inicial.html" class="logo">ilumina</a>
+        <a href="pagina_inicial.html" class="logo">ilumina</a>
 
-          <div class="icones_nav">
-            <img class="icone_busca" src="img/logo.png" alt="Buscar" />
-            <a href="login.html" class="botao_login">Entrar</a>
-          </div>
-        </nav>
-      </div>
-    </header>
-
+        <div class="icones_nav">
+          <button type="button" id="btn-tema" class="botao_tema"
+            aria-label="Alternar modo escuro" title="Alternar tema">
+            🌙
+          </button>
+          <img class="icone_logo" src="img/logo.png" alt="Logo ilumina">
+          <a href="login.html" class="botao_login">Entrar</a>
+        </div>
+      </nav>
+    </div>
   </header>
 
-  <div class="destaque">
-    <img class="imagem" src="img/destaque.jpg" alt="Frasco de perfume">
-    <div class="destaque-texto">
-      <h1>Perfumes: como escolher a sua assinatura e fazer o aroma durar</h1>
-      <p>Famílias olfativas, concentrações e onde aplicar: um guia para encontrar uma fragrância com a sua cara.</p>
-      <a href="materia-destaque.html">Leia mais / 3 minutos</a>
-      <a href="perfume.html">Perfumes</a>
-    </div>
-  </div>
+  <main class="container">
 
-  <main>
-    <div class="coluna">
-      <div class="card">
-        <img class="imagem baixa" src="img/foto1.jpg" alt="Perfume com flores">
-        <h2>Cítricos, florais, amadeirados: conheça as famílias olfativas</h2>
-        <p>Descubra qual delas combina com o seu jeito.</p>
-        <a href="materia-familias.html">Leia mais / 6 min</a>
-        <a href="perfume.html">Perfumes</a>
-      </div>
+    <section class="destaque">
+      <img src="img/destaque.jpg" alt="Frasco de perfume">
 
-      <div class="card">
-        <img class="imagem alta" src="img/foto2.jpg" alt="Perfume no pulso">
-        <h2>Como testar um perfume sem errar</h2>
-        <p>Teste na pele e espere o aroma evoluir antes de decidir.</p>
-        <a href="materia-testar.html">Leia mais / 2 min</a>
-        <a href="perfume.html">Perfumes</a>
-      </div>
-    </div>
+      <div class="destaque_texto">
+        <h1>Perfumes: como escolher a sua assinatura e fazer o aroma durar</h1>
 
-    <div class="coluna">
-      <div class="card">
-        <img class="imagem alta" src="img/foto3.jpg" alt="Frascos de perfume">
-        <h2>Eau de parfum ou colônia: qual a diferença?</h2>
-        <p>A concentração muda a intensidade e a duração do aroma.</p>
-        <a href="materia-diferenca.html">Leia mais / 3 min</a>
-        <a href="perfume.html">Perfumes</a>
-      </div>
+        <p>
+          Famílias olfativas, concentrações e onde aplicar: um guia para
+          encontrar uma fragrância com a sua cara.
+        </p>
 
-      <div class="card">
-        <img class="imagem baixa" src="img/foto4.jpg" alt="Hidratante corporal"><img class="imagem baixa"
-          src="img/foto4.jpg" alt="Hidratante corporal">
-        <h2>Perfume e hidratante: vale combinar?</h2>
-        <p>Aromas parecidos ajudam a prolongar a fragrância na pele.</p>
-        <a href="materia-hidratante.html">Leia mais / 3 min</a>
-        <a href="hidratante.html">Hidratantes</a>
+        <a href="materia-destaque.html" class="botao">Leia mais</a>
       </div>
-    </div>
+    </section>
 
-    <div class="coluna">
-      <div class="card">
-        <img class="imagem baixa" src="img/foto5.jpg" alt="Mulher aplicando perfume">
-        <h2>Onde aplicar o perfume para ele durar mais</h2>
-        <p>Pulsos, pescoço e atrás das orelhas: o porquê de cada ponto.</p>
-        <a href="materia-aplicar.html">Leia mais / 1 min</a>
-        <a href="perfume.html">Perfumes</a>
-      </div>
+    <section id="produtos" class="produtos">
+      <h2>Dicas sobre perfumes</h2>
+      <p>Descubra como escolher, usar e conservar seus perfumes.</p>
 
-      <div class="card">
-        <img class="imagem alta" src="img/foto6.jpg" alt="Perfumes na prateleira">
-        <h2>Como guardar seus perfumes</h2>
-        <p>Luz, calor e umidade estragam a fragrância.</p>
-        <a href="materia-guardar.html">Leia mais / 2 min</a>
-        <a href="perfume.html">Perfumes</a>
+      <div class="grade">
+
+        <section class="cartao">
+          <img src="img/foto1.jpg" alt="Perfume com flores">
+          <h3>Cítricos, florais, amadeirados: conheça as famílias olfativas</h3>
+          <p>Descubra qual delas combina com o seu jeito.</p>
+          <a href="materia-familias.html">Leia mais / 6 min</a>
+        </section>
+
+        <section class="cartao">
+          <img src="img/foto2.jpg" alt="Perfume no pulso">
+          <h3>Como testar um perfume sem errar</h3>
+          <p>Teste na pele e espere o aroma evoluir antes de decidir.</p>
+          <a href="materia-testar.html">Leia mais / 2 min</a>
+        </section>
+
+        <section class="cartao">
+          <img src="img/foto3.jpg" alt="Frascos de perfume">
+          <h3>Eau de parfum ou colônia: qual a diferença?</h3>
+          <p>A concentração muda a intensidade e a duração do aroma.</p>
+          <a href="materia-diferenca.html">Leia mais / 3 min</a>
+        </section>
+
+        <section class="cartao">
+          <img src="img/foto4.jpg" alt="Hidratante corporal">
+          <h3>Perfume e hidratante: vale combinar?</h3>
+          <p>Aromas parecidos ajudam a prolongar a fragrância na pele.</p>
+          <a href="materia-hidratante.html">Leia mais / 3 min</a>
+        </section>
+
+        <section class="cartao">
+          <img src="img/foto5.jpg" alt="Mulher aplicando perfume">
+          <h3>Onde aplicar o perfume para ele durar mais</h3>
+          <p>Pulsos, pescoço e atrás das orelhas: o porquê de cada ponto.</p>
+          <a href="materia-aplicar.html">Leia mais / 1 min</a>
+        </section>
+
+        <section class="cartao">
+          <img src="img/foto6.jpg" alt="Perfumes na prateleira">
+          <h3>Como guardar seus perfumes</h3>
+          <p>Luz, calor e umidade estragam a fragrância.</p>
+          <a href="materia-guardar.html">Leia mais / 2 min</a>
+        </section>
+
       </div>
-    </div>
+    </section>
+
   </main>
 
   <footer class="rodape">
-      <div class="container">
-        <div class="rodape_colunas">
-          <div class="rodape_coluna rodape_marca">
-            <a href="pagina_inicial.html" class="logo">ilumina</a>
-            <p>
-              Dicas de produtos corporais para uma pele saudável, limpa e bem cuidada.
-            </p>
-          </div>
+    <div class="container">
 
-          <div class="rodape_coluna">
-            <h4>Navegue</h4>
-            <ul class="rodape_links">
-              <li><a href="pagina_inicial.html">Ver tudo</a></li>
-              <li><a href="hidratante.html">Hidratantes</a></li>
-              <li><a href="perfume.html">Perfumes</a></li>
-              <li><a href="bodysplash.html">Body Splash</a></li>
-              <li><a href="sabonete-liquido.html">Sabonete Líquido</a></li>
-              <li><a href="oleo-corporal.html">Óleo</a></li>
-              <li><a href="pagina_inicial.html">Sobre</a></li>
-            </ul>
-          </div>
+      <div class="rodape_colunas">
 
-          <div class="rodape_coluna">
-            <h4>Contato</h4>
-            <ul class="rodape_links">
-              <li>
-                <a href="mailto:contato@ilumina.com.br"
-                  >contato@ilumina.com.br</a
-                >
-              </li>
-              <li>
-                <a
-                  href="https://www.instagram.com/ilumina.dicas"
-                  target="_blank"
-                  class="rodape_instagram"
-                >
-                  <img
-                    class="rodape_icone"
-                    src="img/logo.png"
-                    alt="Instagram"
-                  />
-                  @ilumina.dicas
-                </a>
-              </li>
-            </ul>
-          </div>
+        <div class="rodape_coluna rodape_marca">
+          <a href="pagina_inicial.html" class="logo">ilumina</a>
+          <p>
+            Dicas de produtos corporais para uma pele saudável, limpa e bem cuidada.
+          </p>
         </div>
 
-        <p class="copyright">
-          Copyright 2026, todos os direitos reservados por ilumina
-        </p>
-      </div>
-    </footer>
+        <div class="rodape_coluna">
+          <h4>Navegue</h4>
+          <ul class="rodape_links">
+            <li><a href="pagina_inicial.html">Ver tudo</a></li>
+            <li><a href="hidratante.html">Hidratantes</a></li>
+            <li><a href="perfume.html">Perfumes</a></li>
+            <li><a href="bodysplash.html">Body Splash</a></li>
+            <li><a href="sabonete-liquido.html">Sabonete Líquido</a></li>
+            <li><a href="oleo.html">Óleo</a></li>
+            <li><a href="pagina_inicial.html">Sobre</a></li>
+          </ul>
+        </div>
 
+        <div class="rodape_coluna">
+          <h4>Contato</h4>
+          <ul class="rodape_links">
+            <li>
+              <a href="mailto:contato@ilumina.com.br">
+                contato@ilumina.com.br
+              </a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/ilumina.dicas"
+                target="_blank" class="rodape_instagram">
+                <img class="rodape_icone" src="img/logo.png" alt="Instagram">
+                @ilumina.dicas
+              </a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <p class="copyright">
+        Copyright 2026, todos os direitos reservados por ilumina
+      </p>
+
+    </div>
+  </footer>
+
+  <script src="JS/pagina_inicial.js"></script>
 
 </body>
-
 </html>
