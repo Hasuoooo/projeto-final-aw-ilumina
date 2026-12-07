@@ -21,15 +21,19 @@
           <li><a href="hidratante.html">Hidratantes</a></li>
           <li><a href="bodysplash.html">Body Splash</a></li>
           <li><a href="perfume.html">Perfumes</a></li>
-          <li><a href="sabonete-liquido.html">Sabonete Líquido</a></li>
-          <li><a href="#">Óleo</a></li>
+          <li><a href="sabonete-liquido.html">Sabonete</a></li>
+          <li><a href="oleo.html">Óleo</a></li>
           <li><a href="pagina_inicial.html">Sobre</a></li>
         </ul>
 
         <a href="pagina_inicial.html" class="logo">ilumina</a>
 
         <div class="icones_nav">
-          <img class="icone_busca" src="img/logo.png" alt="Buscar" />
+          <button type="button" id="btn-tema" class="botao_tema" aria-label="Alternar modo escuro"
+            title="Alternar tema">
+            🌙
+          </button>
+          <img class="icone_logo" src="img/logo.png" alt="logo ilumina" />
           <a href="login.html" class="botao_login">Entrar</a>
         </div>
       </nav>
@@ -39,7 +43,7 @@
   <main class="container">
 
     <section class="destaque">
-      <img src="img/bannerbody.jpg" alt="Frascos de body splash">
+      <img src="img/bannerbody.webp" alt="Frascos de body splash">
       <div class="destaque_texto">
         <h1>Body splash: perfume leve para o dia inteiro</h1>
         <p>Fragrância suave, com menos álcool e mais frescor. Ela perfuma sem pesar e deixa a pele com cheirinho de
@@ -101,60 +105,50 @@
   </main>
 
   <footer class="rodape">
-      <div class="container">
-        <div class="rodape_colunas">
-          <div class="rodape_coluna rodape_marca">
-            <a href="pagina_inicial.html" class="logo">ilumina</a>
-            <p>
-              Dicas de produtos corporais para uma pele saudável, limpa e bem cuidada.
-            </p>
-          </div>
-
-          <div class="rodape_coluna">
-            <h4>Navegue</h4>
-            <ul class="rodape_links">
-              <li><a href="pagina_inicial.html">Ver tudo</a></li>
-              <li><a href="hidratante.html">Hidratantes</a></li>
-              <li><a href="perfume.html">Perfumes</a></li>
-              <li><a href="bodysplash.html">Body Splash</a></li>
-              <li><a href="sabonete-liquido.html">Sabonete Líquido</a></li>
-              <li><a href="oleo-corporal.html">Óleo</a></li>
-              <li><a href="pagina_inicial.html">Sobre</a></li>
-            </ul>
-          </div>
-
-          <div class="rodape_coluna">
-            <h4>Contato</h4>
-            <ul class="rodape_links">
-              <li>
-                <a href="mailto:contato@ilumina.com.br"
-                  >contato@ilumina.com.br</a
-                >
-              </li>
-              <li>
-                <a
-                  href="https://www.instagram.com/ilumina.dicas"
-                  target="_blank"
-                  class="rodape_instagram"
-                >
-                  <img
-                    class="rodape_icone"
-                    src="img/logo.png"
-                    alt="Instagram"
-                  />
-                  @ilumina.dicas
-                </a>
-              </li>
-            </ul>
-          </div>
+    <div class="container">
+      <div class="rodape_colunas">
+        <div class="rodape_coluna rodape_marca">
+          <a href="pagina_inicial.html" class="logo">ilumina</a>
+          <p>
+            Dicas de produtos corporais para uma pele saudável, limpa e bem cuidada.
+          </p>
         </div>
 
-        <p class="copyright">
-          Copyright 2026, todos os direitos reservados por ilumina
-        </p>
-      </div>
-    </footer>
+        <div class="rodape_coluna">
+          <h4>Navegue</h4>
+          <ul class="rodape_links">
+            <li><a href="pagina_inicial.html">Ver tudo</a></li>
+            <li><a href="hidratante.html">Hidratantes</a></li>
+            <li><a href="perfume.html">Perfumes</a></li>
+            <li><a href="bodysplash.html">Body Splash</a></li>
+            <li><a href="sabonete-liquido.html">Sabonete Líquido</a></li>
+            <li><a href="oleo.html">Óleo</a></li>
+            <li><a href="pagina_inicial.html">Sobre</a></li>
+          </ul>
+        </div>
 
+        <div class="rodape_coluna">
+          <h4>Contato</h4>
+          <ul class="rodape_links">
+            <li>
+              <a href="mailto:contato@ilumina.com.br">contato@ilumina.com.br</a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/ilumina.dicas" target="_blank" class="rodape_instagram">
+                <img class="rodape_icone" src="img/logo.png" alt="Instagram" />
+                @ilumina.dicas
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="copyright">
+        Copyright 2026, todos os direitos reservados por ilumina
+      </p>
+    </div>
+  </footer>
+  <script src="JS/pagina_inicial.js"></script>
 </body>
 
 </html>
