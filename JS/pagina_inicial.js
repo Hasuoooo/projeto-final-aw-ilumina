@@ -8,7 +8,6 @@ if (btnTema) {
   });
 }
 
-
 const trilha = document.querySelector(".cards_ultimas_dicas");
 const cards = document.querySelectorAll(".cards_ultimas_dicas .dica");
 const btnAnterior = document.querySelector(".carrossel_btn.anterior");
@@ -78,8 +77,9 @@ window.addEventListener("resize", () => {
 criarBolinhas();
 moverCarrossel();
 
-// 3. ANIMAÇÃO AO ROLAR A PÁGINA
-const elementosAnimados = document.querySelectorAll(".categoria, .dica, .avaliacao");
+const elementosAnimados = document.querySelectorAll(
+  ".categoria, .dica, .avaliacao",
+);
 
 elementosAnimados.forEach((el) => {
   el.classList.add("aparecer");

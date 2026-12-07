@@ -7,7 +7,6 @@ const descricaoFormulario = document.getElementById("descricao_formulario");
 const irCadastro = document.getElementById("ir_cadastro");
 const irLogin = document.getElementById("ir_login");
 
-// Alternar para o cadastro
 irCadastro.addEventListener("click", function () {
   formLogin.hidden = true;
   formCadastro.hidden = false;
@@ -16,7 +15,6 @@ irCadastro.addEventListener("click", function () {
   descricaoFormulario.textContent = "Cadastre-se para fazer parte da Ilumina.";
 });
 
-// Voltar para o login
 irLogin.addEventListener("click", function () {
   formCadastro.hidden = true;
   formLogin.hidden = false;
@@ -25,7 +23,6 @@ irLogin.addEventListener("click", function () {
   descricaoFormulario.textContent = "Entre na sua conta para continuar.";
 });
 
-// Cadastrar usuário
 formCadastro.addEventListener("submit", function (evento) {
   evento.preventDefault();
 
@@ -75,7 +72,6 @@ formCadastro.addEventListener("submit", function (evento) {
   descricaoFormulario.textContent = "Entre na sua conta para continuar.";
 });
 
-// Fazer login
 formLogin.addEventListener("submit", function (evento) {
   evento.preventDefault();
 
