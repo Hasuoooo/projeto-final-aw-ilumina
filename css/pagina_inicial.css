@@ -332,10 +332,11 @@ body.modo-escuro .banner_principal {
   background: var(--fundo);
 }
 
-
 .carrosel_janela {
   width: 100%;
-  overflow: hidden;
+  max-width: 1200px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
 }
 
 .cards_ultimas_dicas {
