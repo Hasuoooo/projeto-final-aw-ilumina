@@ -1,26 +1,14 @@
 const formLogin = document.getElementById("form_login");
 const formCadastro = document.getElementById("form_cadastro");
 
-const tituloFormulario = document.getElementById("titulo_formulario");
-const descricaoFormulario = document.getElementById("descricao_formulario");
-
-const irCadastro = document.getElementById("ir_cadastro");
-const irLogin = document.getElementById("ir_login");
-
-irCadastro.addEventListener("click", function () {
+document.getElementById("ir_cadastro").addEventListener("click", function () {
   formLogin.hidden = true;
   formCadastro.hidden = false;
-
-  tituloFormulario.textContent = "Crie sua conta";
-  descricaoFormulario.textContent = "Cadastre-se para fazer parte da Ilumina.";
 });
 
-irLogin.addEventListener("click", function () {
+document.getElementById("ir_login").addEventListener("click", function () {
   formCadastro.hidden = true;
   formLogin.hidden = false;
-
-  tituloFormulario.textContent = "Bem-vinda de volta!";
-  descricaoFormulario.textContent = "Entre na sua conta para continuar.";
 });
 
 formCadastro.addEventListener("submit", function (evento) {
@@ -29,47 +17,35 @@ formCadastro.addEventListener("submit", function (evento) {
   const nome = document.getElementById("nome_cadastro").value;
   const email = document.getElementById("email_cadastro").value;
   const senha = document.getElementById("senha_cadastro").value;
-  const confirmarSenha = document.getElementById("confirmar_senha").value;
-
+  const confirmar = document.getElementById("confirmar_senha").value;
   const mensagem = document.getElementById("mensagem_cadastro");
 
   let usuarios = JSON.parse(localStorage.getItem("usuarios")) || [];
+  let existe = false;
 
-  if (senha !== confirmarSenha) {
+  if (senha !== confirmar) {
     mensagem.textContent = "As senhas não são iguais.";
-    return;
+  } else {
+    for (let i = 0; i < usuarios.length; i++) {
+      if (usuarios[i].email === email) {
+        existe = true;
+      }
+    }
+
+    if (existe) {
+      mensagem.textContent = "E-mail já cadastrado.";
+    } else {
+      usuarios.push({ nome: nome, email: email, senha: senha });
+
+      localStorage.setItem("usuarios", JSON.stringify(usuarios));
+
+      mensagem.textContent = "Cadastro realizado com sucesso!";
+      formCadastro.reset();
+
+      formCadastro.hidden = true;
+      formLogin.hidden = false;
+    }
   }
-
-  const usuarioExiste = usuarios.find(function (usuario) {
-    return usuario.email === email;
-  });
-
-  if (usuarioExiste) {
-    mensagem.textContent = "Esse e-mail já está cadastrado.";
-    return;
-  }
-
-  const novoUsuario = {
-    nome: nome,
-    email: email,
-    senha: senha,
-  };
-
-  usuarios.push(novoUsuario);
-
-  localStorage.setItem("usuarios", JSON.stringify(usuarios));
-
-  mensagem.textContent = "Conta criada com sucesso! Faça seu login.";
-
-  formCadastro.reset();
-
-  document.getElementById("email_login").value = email;
-
-  formCadastro.hidden = true;
-  formLogin.hidden = false;
-
-  tituloFormulario.textContent = "Bem-vinda de volta!";
-  descricaoFormulario.textContent = "Entre na sua conta para continuar.";
 });
 
 formLogin.addEventListener("submit", function (evento) {
@@ -77,20 +53,19 @@ formLogin.addEventListener("submit", function (evento) {
 
   const email = document.getElementById("email_login").value;
   const senha = document.getElementById("senha_login").value;
-
   const mensagem = document.getElementById("mensagem_login");
 
   let usuarios = JSON.parse(localStorage.getItem("usuarios")) || [];
+  let encontrou = false;
 
-  const usuarioEncontrado = usuarios.find(function (usuario) {
-    return usuario.email === email && usuario.senha === senha;
-  });
+  for (let i = 0; i < usuarios.length; i++) {
+    if (usuarios[i].email === email && usuarios[i].senha === senha) {
+      encontrou = true;
+    }
+  }
 
-  if (usuarioEncontrado) {
-    localStorage.setItem("usuarioLogado", JSON.stringify(usuarioEncontrado));
-
-    alert("Login realizado com sucesso! Bem-vinda à Ilumina.");
-
+  if (encontrou) {
+    alert("Login realizado com sucesso!");
     window.location.href = "pagina_inicial.html";
   } else {
     mensagem.textContent = "E-mail ou senha incorretos.";
