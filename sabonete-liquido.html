@@ -8,23 +8,39 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/sabonete-liquido.css">
-    <script src="sabonete-liquido.js" defer></script>
+    <script src="sabonete-liquido.js"></script>
 </head>
 <body>
     <div id="padronizacao">
-        <header id="cab">
-            <div id="cabeçalho">
-                <nav>
-                    <ul id="links">
-                        <li class="links"><a href=".">ver tudo</a></li>
-                        <li class="links"><a href=".">makeup</a></li>
-                        <li class="links"><a href=".">skin care</a></li>
-                        <li class="links"><a href=".">sobre</a></li>
-                    </ul>
-                </nav>
-                <h1 id="titulo">ilumina</h1>
-                <i id="busca">Icone de busca</i>
+        <header class="cabecalho">
+            <div class="container">
+            <nav class="navbar">
+            <ul class="menu">
+                <li><a href="pagina_inicial.html" class="ativo">Tudo</a></li>
+                <li><a href="hidratante.html">Hidratantes</a></li>
+                <li><a href="bodysplash.html">BodySplash</a></li>
+                <li><a href="perfume.html">Perfumes</a></li>
+                <li><a href="sabonete-liquido.html">Sabonete</a></li>
+                <li><a href="#sobre-nos">Sobre</a></li>
+            </ul>
+
+            <a href="pagina_inicial.html" class="logo">ilumina</a>
+
+            <div class="icones_nav">
+                <button
+                type="button"
+                id="btn-tema"
+                class="botao_tema"
+                aria-label="Alternar modo escuro"
+                title="Alternar tema"
+                >
+                🌙
+                </button>
+                <img class="icone_logo" src="img/logo.png" alt="logo ilumina" />
+                <a href="login.html" class="botao_login">Entrar</a>
             </div>
+            </nav>
+        </div>
         </header>
         <main>
             <section id="bloco-principal">
@@ -104,12 +120,12 @@
         </main>
         <footer id="rodape">
             <nav id="categorias-rodape">
-                <a href=".">DICAS</a>
-                <a href=".">MAKE</a>
-                <a href=".">SKINCARE</a>
-                <a href=".">PERFUMES</a>
-                <a href=".">CORPO</a>
-                <a href=".">SABONETE</a>
+                <a href="pagina_inicial.html">Tudo</a>
+                <a href="hidratante.html">Hidratantes</a>
+                <a href="bodysplash.html">BodySplash</a>
+                <a href="perfume.html">Perfumes</a>
+                <a href="sabonete-liquido.html">Sabonete</a>
+                <a href="sobre-nos">Sobre</a>
             </nav>
             <div id="identidade-rodape">
                 <h2>ilumina</h2>
