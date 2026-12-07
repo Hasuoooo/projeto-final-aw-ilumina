@@ -88,12 +88,13 @@ img {
   display: flex;
   align-items: center;
   padding: 18px 0;
+  gap: 32px;
 }
 
 .menu {
   flex: 1;
   display: flex;
-  gap: 28px;
+  gap: 20px;
 }
 
 .menu a {
