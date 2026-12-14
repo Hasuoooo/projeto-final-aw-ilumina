@@ -230,7 +230,7 @@ body.modo-escuro .banner_principal {
 
 
 .categoria img {
-  width: 80%;
+  width: 250px;
   transition: opacity 0.3s, transform 0.3s;
   border-radius: 15px;
   margin: 0 auto 16px;
@@ -266,7 +266,7 @@ body.modo-escuro .banner_principal {
 }
 
 #oleo_paixao img {
-  width: 100%;
+  width: 600px;
   border-radius: 25px;
   transition: transform 0.3s; 
 }
@@ -301,7 +301,7 @@ body.modo-escuro .banner_principal {
 }
 
 .tabela_dicas {
-  width: 100%;
+  width: 1200px;
   border-collapse: collapse;
   background: var(--claro);
   border-radius: 12px;
@@ -332,12 +332,6 @@ body.modo-escuro .banner_principal {
   background: var(--fundo);
 }
 
-
-.carrosel_janela {
-  width: 100%;
-  overflow: hidden;
-}
-
 .cards_ultimas_dicas {
   display: flex;
   gap: 28px;
@@ -354,7 +348,7 @@ body.modo-escuro .banner_principal {
 }
 
 .dica img {
-  width: 100%;
+  width: 1200px;
   margin-bottom: 20px;
   border-radius: 15px;
   object-fit: cover;
@@ -390,52 +384,11 @@ body.modo-escuro .banner_principal {
   color: var(--cinza);
 }
 
-.carrossel_controles {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 16px;
-  margin-top: 28px;
-}
-
-.carrossel_btn {
-  width: 42px;
-  height: 42px;
-  border-radius: 50%;
-  background: var(--marrom);
-  color: var(--fundo);
-  border: none;
-  font-family: var(--fonte);
-  font-size: 16px;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: background-color 0.2s, transform 0.2s;
-}
-
-.carrossel_btn:hover {
-  background: var(--marrom-escuro);
-  transform: scale(1.06);
-}
-
-.carrossel_indicadores {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.carrossel_ponto {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  border: none;
-  background: var(--linha);
-  cursor: pointer;
-}
-
-.carrossel_ponto.ativo {
-  background: var(--marrom);
+.carrosel_janela {
+  width: 100%;
+  max-width: 1200px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
 }
 
 .aparecer {
