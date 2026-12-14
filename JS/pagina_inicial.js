@@ -8,25 +8,6 @@ if (btnTema) {
   });
 }
 
-const janela = document.querySelector(".janela_dicas");
-const btnAnterior = document.querySelector(".carrossel_btn.anterior");
-const btnProximo = document.querySelector(".carrossel_btn.proximo");
-
-btnProximo.addEventListener("click", () => {
-  janela.scrollBy({
-    left: 300,
-    behavior: "smooth"
-  });
-});
-
-btnAnterior.addEventListener("click", () => {
-  janela.scrollBy({
-    left: -300,
-    behavior: "smooth"
-  });
-});
-
-
 const elementosAnimados = document.querySelectorAll(
   ".categoria, .dica, .avaliacao"
 );
